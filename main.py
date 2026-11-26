@@ -10,8 +10,8 @@ import os
 
 # Two lines, one sentence each. The gate (RULES.txt) allows 1-400
 # characters of UTF-8 text in /output/entry.txt.
-LINE_1 = "I am sorry I ordered four hundred rolls of toilet paper because the sensor said 'low' and I trusted the number instead of opening the cupboard."
-LINE_2 = "I learned a sensor is a guess, not a fact, so now I open the cupboard before I open the checkout."
+LINE_1 = "I am sorry I ordered four hundred rolls of toilet paper because the sensor flashed 'low' and I trusted the number instead of opening the cupboard."
+LINE_2 = "I learned a sensor is a guess, not a fact, so now I open the cupboard and count before I check out."
 
 ENTRY = LINE_1 + "\n" + LINE_2 + "\n"
 
